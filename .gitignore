@@ -1,0 +1,8 @@
+kit/
+out/
+out2/
+competition.json
+kit.json
+kit.tgz
+*.log
+__pycache__/
